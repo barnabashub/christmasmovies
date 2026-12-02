@@ -72,6 +72,12 @@ describe('url state', () => {
     expect(parseFilters(serializeFilters(filters))).toEqual(filters)
   })
 
+  it('keeps spaces while typing a query', () => {
+    const filters = { ...EMPTY_FILTERS, q: 'home ' }
+    expect(parseFilters(serializeFilters(filters)).q).toBe('home ')
+    expect(isFiltering({ ...EMPTY_FILTERS, q: '  ' })).toBe(false)
+  })
+
   it('ignores unknown values and reports emptiness', () => {
     const parsed = parseFilters(new URLSearchParams('kind=movie,nope&sort=weird&genre=horror'))
     expect(parsed.kinds).toEqual(['movie'])

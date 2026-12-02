@@ -18,6 +18,15 @@ interface Props<T> {
 
 const TYPE_AHEAD_RESET_MS = 700
 const PAGE = 10
+const VIEWPORT_MARGIN = 16
+
+function keepInViewport(element: HTMLElement) {
+  element.style.transform = ''
+  const { left, right } = element.getBoundingClientRect()
+  const overflowRight = Math.min(0, window.innerWidth - VIEWPORT_MARGIN - right)
+  const shift = left + overflowRight < VIEWPORT_MARGIN ? VIEWPORT_MARGIN - left : overflowRight
+  if (shift) element.style.transform = `translateX(${shift}px)`
+}
 
 export function Dropdown<T extends string | number | undefined>({ label, value, options, onChange, align = 'start' }: Props<T>) {
   const id = useId()
@@ -38,6 +47,10 @@ export function Dropdown<T extends string | number | undefined>({ label, value, 
     }
     document.addEventListener('pointerdown', onPointer)
     return () => document.removeEventListener('pointerdown', onPointer)
+  }, [open])
+
+  useLayoutEffect(() => {
+    if (open && list.current) keepInViewport(list.current)
   }, [open])
 
   useLayoutEffect(() => {
