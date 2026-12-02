@@ -52,7 +52,7 @@ export function parseFilters(params: URLSearchParams): Filters {
 
 export function serializeFilters(filters: Filters): URLSearchParams {
   const entries: [string, string | number | undefined][] = [
-    ['q', filters.q.trim() || undefined],
+    ['q', filters.q || undefined],
     ['kind', filters.kinds.join(',') || undefined],
     ['genre', filters.genres.join(',') || undefined],
     ['occasion', filters.holiday],
@@ -68,7 +68,7 @@ export function serializeFilters(filters: Filters): URLSearchParams {
   return new URLSearchParams(entries.filter((e): e is [string, string] => e[1] !== undefined).map(([k, v]) => [k, String(v)]))
 }
 
-export const isFiltering = (filters: Filters) => serializeFilters(filters).toString() !== ''
+export const isFiltering = (filters: Filters) => serializeFilters({ ...filters, q: filters.q.trim() }).toString() !== ''
 
 export const decadeOf = (year: number) => Math.floor(year / 10) * 10
 
