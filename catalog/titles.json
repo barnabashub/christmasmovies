@@ -3175,5 +3175,231 @@
       "episode": 4,
       "firstAired": 2020
     }
+  },
+  {
+    "id": "love-hard",
+    "kind": "movie",
+    "title": "Love Hard",
+    "year": 2021,
+    "countries": [
+      "US"
+    ],
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "romance",
+      "comedy"
+    ],
+    "tmdbId": 734265
+  },
+  {
+    "id": "holidaze-2014",
+    "kind": "movie",
+    "title": "Holidaze",
+    "year": 2014,
+    "countries": [
+      "US"
+    ],
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "romance",
+      "drama",
+      "family"
+    ],
+    "tmdbId": 242555
+  },
+  {
+    "id": "in-a-holidaze",
+    "kind": "movie",
+    "title": "In a Holidaze",
+    "year": 2026,
+    "countries": [
+      "US"
+    ],
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "romance",
+      "comedy"
+    ],
+    "tmdbId": 1588626
+  },
+  {
+    "id": "holidaze-2019-short",
+    "kind": "movie",
+    "title": "Holidaze",
+    "year": 2019,
+    "countries": [
+      "US"
+    ],
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "animation",
+      "romance",
+      "family",
+      "fantasy"
+    ],
+    "tmdbId": 658135
+  },
+  {
+    "id": "holidazed",
+    "kind": "series",
+    "title": "Holidazed",
+    "year": 2024,
+    "countries": [
+      "US"
+    ],
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "comedy",
+      "drama"
+    ],
+    "tmdbId": 227311
+  },
+  {
+    "id": "best-christmas-ever",
+    "kind": "movie",
+    "title": "Best. Christmas. Ever!",
+    "year": 2023,
+    "countries": [
+      "US"
+    ],
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "comedy"
+    ],
+    "tmdbId": 987490
+  },
+  {
+    "id": "guarding-stars",
+    "kind": "movie",
+    "title": "Guarding Stars",
+    "year": 2026,
+    "countries": [
+      "US"
+    ],
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "romance",
+      "comedy"
+    ],
+    "tmdbId": 1551025
+  },
+  {
+    "id": "a-castle-for-christmas",
+    "kind": "movie",
+    "title": "A Castle for Christmas",
+    "year": 2021,
+    "countries": [
+      "US"
+    ],
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "romance",
+      "comedy"
+    ],
+    "tmdbId": 758879
+  },
+  {
+    "id": "a-dogs-perfect-christmas",
+    "kind": "movie",
+    "title": "A Dog's Perfect Christmas",
+    "year": 2026,
+    "countries": [
+      "US"
+    ],
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "comedy",
+      "drama",
+      "family"
+    ],
+    "tmdbId": 1570488
+  },
+  {
+    "id": "a-merry-little-ex-mas",
+    "kind": "movie",
+    "title": "A Merry Little Ex-Mas",
+    "year": 2025,
+    "countries": [
+      "US"
+    ],
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "romance",
+      "comedy"
+    ],
+    "tmdbId": 1401318
+  },
+  {
+    "id": "the-noel-diary",
+    "kind": "movie",
+    "title": "The Noel Diary",
+    "year": 2022,
+    "countries": [
+      "US"
+    ],
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "romance",
+      "drama"
+    ],
+    "tmdbId": 736918
+  },
+  {
+    "id": "diary-of-a-wimpy-kid-christmas-cabin-fever",
+    "kind": "movie",
+    "title": "Diary of a Wimpy Kid Christmas: Cabin Fever",
+    "year": 2023,
+    "countries": [
+      "US"
+    ],
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "animation",
+      "family",
+      "comedy"
+    ],
+    "tmdbId": 1123093
+  },
+  {
+    "id": "diary-of-a-wimpy-kid-christmas-the-getaway",
+    "kind": "movie",
+    "title": "Diary of a Wimpy Kid Christmas: The Getaway",
+    "year": 2026,
+    "countries": [
+      "US"
+    ],
+    "languages": [
+      "en"
+    ],
+    "genres": [
+      "animation",
+      "family",
+      "comedy"
+    ],
+    "tmdbId": 1519780
   }
 ]
